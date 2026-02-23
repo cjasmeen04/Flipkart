@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    background-color: rgb(220,219,219);
+}
+ .logo img{
+    background-color: yellow;
+}
+.nav{
+    flex:1;
+    display: flex;
+    background-color: white;
+    padding: 10px 5%;
+    justify-content: space-between;
+}
+.searchbar{
+    background-color: white;
+    border-width: 2px;
+    flex:1;
+    display:flex;
+    align-items: center;
+}
+.searchbar >input[type="search"]{
+    flex:1;
+    border:none;
+    width:44%;
+    outline:none;
+    padding: 5px;
+font-size:18px;
+font-family: sans-serif;
+font-weight:100px;
+}
